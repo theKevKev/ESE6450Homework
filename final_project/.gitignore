@@ -1,0 +1,45 @@
+# Datasets and generated experiment outputs
+/PIE-Bench_v1/
+/*_comparison/cohort/
+/*_comparison/pose/
+/*_comparison/depth/
+/*_comparison/latents/
+/*_comparison/*/annotation_images/
+/*_comparison/paired_effects.pdf
+*.zip
+*.png
+*.jpg
+*.jpeg
+!/report/figures/*.png
+!/report/figures/*.jpg
+!/report/figures/*.jpeg
+
+# Local notebooks
+/pie_bench_colab.ipynb
+/pie_bench_colab.executed.ipynb
+/test.ipynb
+
+# Model weights
+checkpoints/
+weights/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+
+# Local environment and build files
+/report/draft.pdf
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv*/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz

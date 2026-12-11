@@ -1,0 +1,10 @@
+comparison,metric,images,wins,mean_improvement
+Direct Inversion vs. DDIM + P2P,ssim_unedit_part,12,12,0.13470258812109628
+Pose vs. zero residual,ssim_unedit_part,12,10,0.009575473765532175
+Depth vs. zero residual,ssim_unedit_part,12,9,0.025379285216331482
+Direct Inversion vs. DDIM + P2P,lpips_unedit_part,12,12,0.16536131516719857
+Pose vs. zero residual,lpips_unedit_part,12,8,-0.0009287260472774506
+Depth vs. zero residual,lpips_unedit_part,12,9,0.05145843575398127
+Direct Inversion vs. DDIM + P2P,clip_similarity_target_image,12,7,-0.2074883778889974
+Pose vs. zero residual,clip_similarity_target_image,12,6,-0.4302460352579753
+Depth vs. zero residual,clip_similarity_target_image,12,5,-1.4867943127950032
